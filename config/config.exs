@@ -1,5 +1,8 @@
 import Config
 
+# This tells Ash about your domain, which is used to find available resource and actions
+config :helpdesk, :ash_domains, [Helpdesk.Support]
+
 config :ash,
   allow_forbidden_field_for_relationships_by_default?: true,
   include_embedded_source_by_default?: false,
